@@ -1,0 +1,382 @@
+/* ==================== BASE ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #ffffff;
+  color: #e0e0ff;
+  line-height: 1.6;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 140px 90px 70px 90px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.section-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 90px 50px 90px;
+  width: 100%;
+  background: rgb(255, 255, 255);
+  backdrop-filter: blur(12px);
+}
+
+.logo img {
+  width: 175px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  font-size: 16.5px;
+  font-weight: 600;
+  list-style: none;
+  color: rgba(2, 3, 5, 1);
+  line-height: 100%;
+}
+
+.nav-links a:hover {
+  color: #a855f7;
+  transition: color 0.3s;
+}
+
+.btn-signup {
+  background: rgba(13, 15, 18, 1);
+  color: white;
+  border: none;
+  font-size: 17px;
+  width: 160px;
+  height: 60px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-signup:hover {
+  background: #7e22ce;
+}
+
+/* ==================== HERO ==================== */
+.hero {
+  padding-top: 60px;
+}
+
+/* КАРТОЧКА С ФОНОМ */
+.hero-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  border-radius: 28px;
+  padding: 64px;
+  background: url("./assets/Rectangle 3.png") no-repeat center/cover;
+  overflow: visible;
+}
+
+/* ТЕКСТ */
+.hero-text h1 {
+  color: white;
+  font-size: 50px;
+  line-height: 1.1;
+}
+
+.hero-actions {
+  margin-top: 32px;
+  display: flex;
+  gap: 26px;
+}
+
+.btn-primary {
+  background: rgba(13, 15, 18, 1);
+  color: white;
+  border: none;
+  font-size: 18px;
+  width: 160px;
+  height: 60px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #7e22ce;
+}
+
+.btn-video {
+  background: transparent;
+  color: rgb(0, 0, 0);
+  font-size: 18px;
+  width: 160px;
+  height: 60px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-video:hover {
+  background: rgb(0, 0, 0);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #7e22ce;
+}
+
+/* ВИЗУАЛ */
+.hero-visual {
+  position: relative;
+  height: 420px;
+}
+
+/* ДЕВУШКА */
+.hero-girl {
+  position: absolute;
+  bottom: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 590px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ОБЩИЙ СТИЛЬ СЧЁТЧИКОВ */
+.stat {
+  position: absolute;
+  z-index: 3; /* 👈 ПОВЕРХ ДЕВУШКИ */
+}
+
+.Spacewalks {
+  transform: translateX(-50%);
+  width: 300px;
+}
+
+.Exercises {
+  width: 270px;
+  transform: translateX(-50%);
+}
+/* РАСПОЛОЖЕНИЕ */
+.stat-1 {
+  top: 290px;
+  left: 80px;
+}
+
+.stat-2 {
+  top: 220px;
+  right: -170px;
+}
+
+.stat-3 {
+  bottom: -20px;
+  background: #0b0b0f;
+  color: white;
+}
+/* ==================== PARTNERS ==================== */
+.partners {
+  padding: 64px 0;
+  border-top: 1px solid rgba(147, 51, 234, 0.2);
+  background: #000;
+}
+
+.partners-title {
+  text-align: center;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 32px;
+}
+
+.partners-logos {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #4b5563;
+  filter: grayscale(1);
+  opacity: 0.8;
+  transition: all 0.5s;
+}
+
+.partners-logos:hover {
+  filter: grayscale(0);
+  opacity: 1;
+}
+
+/* ==================== COMMUNITY ==================== */
+.community {
+  padding: 96px 0;
+  background: linear-gradient(to bottom, #000, #3b0764);
+}
+
+.community h2 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.community-text {
+  font-size: 1.25rem;
+  color: #d1d5db;
+  text-align: center;
+  max-width: 48rem;
+  margin: 0 auto 48px;
+}
+
+.community-form {
+  display: flex;
+  max-width: 28rem;
+  margin: 0 auto;
+  gap: 12px;
+  flex-direction: column;
+}
+
+.form-input {
+  flex: 1;
+  padding: 16px 24px;
+  border-radius: 9999px;
+  background: rgba(147, 51, 234, 0.15);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  color: white;
+  font-size: 1rem;
+}
+
+.form-input::placeholder {
+  color: #9ca3af;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2);
+}
+
+/* ==================== FEATURES ==================== */
+.features {
+  padding: 96px 0;
+  background: #000;
+}
+
+.features-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.08), #000);
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid rgba(147, 51, 234, 0.2);
+  transition: all 0.3s;
+}
+
+.feature-card:hover {
+  border-color: #a855f7;
+  transform: translateY(-8px);
+}
+
+.feature-number {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: #a855f7;
+  opacity: 0.25;
+  margin-bottom: 16px;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #9ca3af;
+}
+
+/* ==================== FOOTER ==================== */
+.footer {
+  padding: 64px 0;
+  border-top: 1px solid rgba(147, 51, 234, 0.3);
+  background: #000;
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 16px;
+}
+
+.footer-links a:hover {
+  color: #a855f7;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-image-wrapper {
+    display: none;
+  }
+
+  .hero-content h1 {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .partners-logos {
+    gap: 40px;
+  }
+}
